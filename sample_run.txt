@@ -1,0 +1,204 @@
+
+		---------------------------------------
+		|============== CRIC-IN ==============|
+		|                                     |
+		|   Welcome to the Virtual Cricket    |
+		|                Game                 |
+		---------------------------------------
+
+		----------------------------------------------------------
+		|====================== INSTRUCTIONS ====================|
+		|                                                        |
+		| 1. Create 2 teams (Team-A and Team-B with 4 players    |
+		|    each) from a given pool of 11 players.              |
+		| 2. Lead the toss and decide the choice of play.        |
+		| 3. Each innings will be of 6 balls.                    |
+		| 4. On each ball the batsman scores 0 to 6 runs at      |
+		|    random. A score of 0 means the batsman is OUT.      |
+		----------------------------------------------------------
+
+Press Enter to view the pool of players
+		-----------------------------------
+		|======== Pool of Players ========|
+		-----------------------------------
+			[0] Virat
+			[1] Rohit
+			[2] Dhoni
+			[3] Hardik
+			[4] Jadeja
+			[5] Bumrah
+			[6] Shami
+			[7] Gill
+			[8] Rahul
+			[9] Pant
+			[10] Siraj
+
+-------------------------------------------
+|====== Create Team-A and Team-B =========|
+-------------------------------------------
+
+Select player 1 of Team-A (0-10): 0
+Select player 1 of Team-B (0-10): 1
+Select player 2 of Team-A (0-10): 2
+Select player 2 of Team-B (0-10): 3
+Select player 3 of Team-A (0-10): 4
+Select player 3 of Team-B (0-10): 5
+Select player 4 of Team-A (0-10): 6
+Select player 4 of Team-B (0-10): 7
+--------------------------		--------------------------
+|======== Team-A ========|		|======== Team-B ========|
+--------------------------		--------------------------
+| [0] Virat              |		| [0] Rohit              |
+| [1] Dhoni              |		| [1] Hardik             |
+| [2] Jadeja             |		| [2] Bumrah             |
+| [3] Shami              |		| [3] Gill               |
+--------------------------		--------------------------
+
+Press Enter to toss the coin
+-----------------------------------
+|========== Let's Toss ==========|
+-----------------------------------
+
+Tossing the coin...
+
+Team-A won the toss.
+
+Enter 1 to bat or 2 to bowl first.
+1. Bat
+2. Bowl
+Your choice: 1
+Team-A won the toss and elected to bat first.
+
+		||| FIRST INNINGS STARTS |||
+
+Team-A - Virat is batting.
+Team-B - Rohit is bowling.
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Virat OUT!
+
+--------------------------------------------------------------------------
+	Team-A  0-1 (1)  |  Virat  0 (1)	Rohit  1-0-1
+--------------------------------------------------------------------------
+
+Dhoni is the new batsman.
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Dhoni OUT!
+
+--------------------------------------------------------------------------
+	Team-A  0-2 (2)  |  Dhoni  0 (1)	Rohit  2-0-2
+--------------------------------------------------------------------------
+
+Jadeja is the new batsman.
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Jadeja 3 run(s)!
+
+--------------------------------------------------------------------------
+	Team-A  3-2 (3)  |  Jadeja  3 (1)	Rohit  3-3-2
+--------------------------------------------------------------------------
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Jadeja 4 run(s)!
+
+--------------------------------------------------------------------------
+	Team-A  7-2 (4)  |  Jadeja  7 (2)	Rohit  4-7-2
+--------------------------------------------------------------------------
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Jadeja 1 run(s)!
+
+--------------------------------------------------------------------------
+	Team-A  8-2 (5)  |  Jadeja  8 (3)	Rohit  5-8-2
+--------------------------------------------------------------------------
+
+Press Enter to bowl...
+Bowling...
+
+Rohit to Jadeja OUT!
+
+--------------------------------------------------------------------------
+	Team-A  8-3 (6)  |  Jadeja  8 (4)	Rohit  6-8-3
+--------------------------------------------------------------------------
+
+Shami is the new batsman.
+
+		||| FIRST INNINGS ENDS |||
+
+Team-A scored 8-3 in 6 balls.
+Team-B needs 9 runs to win in 6 balls.
+
+Press Enter to start the second innings
+		||| SECOND INNINGS STARTS |||
+
+Team-B - Rohit is batting.
+Team-A - Virat is bowling.
+
+Press Enter to bowl...
+Bowling...
+
+Virat to Rohit 1 run(s)!
+
+--------------------------------------------------------------------------
+	Team-B  1-0 (1)  |  Rohit  1 (1)	Virat  1-1-0
+--------------------------------------------------------------------------
+
+Press Enter to bowl...
+Bowling...
+
+Virat to Rohit 4 run(s)!
+
+--------------------------------------------------------------------------
+	Team-B  5-0 (2)  |  Rohit  5 (2)	Virat  2-5-0
+--------------------------------------------------------------------------
+
+Press Enter to bowl...
+Bowling...
+
+Virat to Rohit 5 run(s)!
+
+--------------------------------------------------------------------------
+	Team-B  10-0 (3)  |  Rohit  10 (3)	Virat  3-10-0
+--------------------------------------------------------------------------
+
+		||| TARGET CHASED! |||
+
+		||||||||||||||| MATCH RESULT |||||||||||||||
+
+		Team-B WON THE MATCH by 4 wicket(s)!
+
+		||||||||||||||| MATCH SUMMARY |||||||||||||||
+
+Team-A  8-3 (6 balls)
+=============================================
+| PLAYER       | BATTING       | BOWLING
+---------------------------------------------
+| [0] Virat    | 0(1)          | 3-10-0
+| [1] Dhoni    | 0(1)          | 0-0-0
+| [2] Jadeja   | 8(4)          | 0-0-0
+| [3] Shami    | 0(0)          | 0-0-0
+=============================================
+
+Team-B  10-0 (3 balls)
+=============================================
+| PLAYER       | BATTING       | BOWLING
+---------------------------------------------
+| [0] Rohit    | 10(3)         | 6-8-3
+| [1] Hardik   | 0(0)          | 0-0-0
+| [2] Bumrah   | 0(0)          | 0-0-0
+| [3] Gill     | 0(0)          | 0-0-0
+=============================================
+
+Batting: runs(balls)   Bowling: balls-runs-wickets
+
